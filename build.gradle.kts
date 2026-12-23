@@ -3,8 +3,8 @@ import org.openapitools.generator.gradle.plugin.extensions.OpenApiGeneratorValid
 
 plugins {
     id("org.openapi.generator") version "7.25.0"
-    kotlin("jvm") version "2.4.0" apply false
-    kotlin("plugin.serialization") version "2.4.0" apply false
+    kotlin("jvm") version "2.4.20" apply false
+    kotlin("plugin.serialization") version "2.4.20" apply false
 }
 
 group = "com.xingzhi"
